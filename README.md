@@ -1,16 +1,21 @@
-## Hi there 👋
+## Vianjali Lifestyle Co.
 
-<!--
-**vianjali/vianjali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Lifestyle • Wellness • Home
 
-Here are some ideas to get you started:
+Floral scented candles, home decor & wellness essentials — scents that feel like perfume, glow that feels like calm.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What we offer
+
+- **Floral scented candles** — rose, jasmine, lavender, tuberose, peony
+- **Home decor**
+- **Wellness**
+- **Gifting & bulk orders**
+
+### Shop & contact
+
+- Website: https://vianjali.github.io/
+- Instagram: @vianjali_co
+- WhatsApp order: 7808816874
+- Email: vianjali.co@gmail.com
+
+Cash on Delivery available across India. DM to order.
